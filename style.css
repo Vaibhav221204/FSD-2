@@ -1,0 +1,76 @@
+/* Apply box-sizing for predictable element sizing */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+/* Full viewport height and flex centering */
+body, html {
+  height: 100%;
+  margin: 0;
+  display: flex;
+  justify-content: center; /* horizontally center */
+  align-items: center; /* vertically center */
+  background: #f7f9fc;
+  font-family: Arial, sans-serif;
+}
+
+/* Login card container */
+.login-card {
+  width: 350px; /* total width including padding and border */
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background-color: #fff;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Heading centered */
+.login-card h2 {
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+/* Form layout */
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Left aligned labels */
+label {
+  text-align: left;
+  margin-bottom: 6px;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+/* Inputs full width with padding */
+input[type="email"],
+input[type="password"] {
+  width: 100%;
+  padding: 8px 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+/* Full width submit button */
+button[type="submit"] {
+  width: 100%;
+  padding: 10px 0;
+  background-color: #4A90E2;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  text-align: center;
+}
+
+button[type="submit"]:hover {
+  background-color: #357ABD;
+}
